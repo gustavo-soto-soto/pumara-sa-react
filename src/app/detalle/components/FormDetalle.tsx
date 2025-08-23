@@ -179,11 +179,11 @@ const FormDetalle = ({ id }: Props) => {
               Regresar
             </button>
           </Link>
-          <button className="px-4 py-2 rounded-2xl bg-blue-600 text-white hover:bg-blue-700 transition cursor-pointer hover:text-white">
-            <Link href={`/propuesta/${id}`} className="text-white">
+          <Link href={`/propuesta/${id}`} className="text-white">
+            <button className="px-4 py-2 rounded-2xl bg-blue-600 text-white hover:bg-blue-700 transition cursor-pointer hover:text-white">
               Participar
-            </Link>
-          </button>
+            </button>
+          </Link>
         </div>
       </div>
     </div>
