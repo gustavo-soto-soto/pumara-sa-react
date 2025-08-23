@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PropuestaProvider } from "../context/propuestaContext";
 
 export const metadata: Metadata = {
   title: "Propuesta solicitudes",
@@ -11,11 +12,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="es">
-      <body
-      >
-        {children}
-      </body>
-    </html>
+    <PropuestaProvider>
+      {children}
+    </PropuestaProvider>
   );
 }
